@@ -155,11 +155,14 @@ export default function Seo({ apartment }) {
             '@type': 'QuantitativeValue',
             maxValue: apartment?.guests ?? 4,
           },
-          amenityFeature: (apartment?.amenityKeys ?? []).map((key) => ({
-            '@type': 'LocationFeatureSpecification',
-            name: t(`amenities.${key}`),
-            value: true,
-          })),
+          amenityFeature: (apartment?.amenityCategories ?? [])
+            .flatMap((cat) => cat.items)
+            .slice(0, 20)
+            .map((item) => ({
+              '@type': 'LocationFeatureSpecification',
+              name: item.label,
+              value: true,
+            })),
           aggregateRating: {
             '@type': 'AggregateRating',
             ratingValue: site.rating,

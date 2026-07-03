@@ -25,6 +25,7 @@ const AmenityIcon = ({ name }) => {
 export default function About({ apartment }) {
   const { t } = useI18n()
   const comingSoon = apartment.status === 'coming-soon'
+  const paragraphs = apartment.description.split('\n\n').filter(Boolean)
 
   const stats = comingSoon
     ? []
@@ -33,7 +34,9 @@ export default function About({ apartment }) {
         {
           icon: 'bed',
           label: t('about.bedrooms', { count: apartment.bedrooms }),
-          sub: t('about.privateRooms'),
+          sub: apartment.groundFloor
+            ? t('about.groundFloor')
+            : t('about.privateRooms'),
         },
         {
           icon: 'bath',
@@ -58,9 +61,11 @@ export default function About({ apartment }) {
             <h2 className="mt-2 font-display text-3xl font-semibold text-ink">
               {comingSoon ? t('about.titleSoon') : t('about.title')}
             </h2>
-            <p className="mt-4 text-lg leading-relaxed text-ink-soft">
-              {apartment.description}
-            </p>
+            <div className="mt-4 space-y-4 text-lg leading-relaxed text-ink-soft">
+              {paragraphs.map((p) => (
+                <p key={p.slice(0, 40)}>{p}</p>
+              ))}
+            </div>
 
             {!comingSoon && (
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
@@ -88,6 +93,26 @@ export default function About({ apartment }) {
                   </li>
                 ))}
               </ul>
+            )}
+
+            {!comingSoon && site.host && (
+              <div className="mt-8 flex items-center gap-4 rounded-2xl bg-sand-50 p-4 ring-1 ring-sand-200">
+                <span className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full bg-aegean-600 font-display text-xl font-semibold text-white">
+                  {site.host.name.charAt(0)}
+                </span>
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-aegean-600">
+                    {t('about.hostTitle')}
+                  </p>
+                  <p className="font-display text-lg font-semibold text-ink">
+                    {site.host.name}
+                  </p>
+                  <p className="text-sm text-ink-muted">
+                    {t('about.hostScore')}: {site.host.rating}/10 ·{' '}
+                    {t('about.hostLanguages')}: {t('policies.languagesValue')}
+                  </p>
+                </div>
+              </div>
             )}
           </div>
 

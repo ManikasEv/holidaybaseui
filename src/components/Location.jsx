@@ -11,64 +11,63 @@ export default function Location({ apartment }) {
   return (
     <section id="location" className="py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-wider text-aegean-600">
-              {t('location.eyebrow')}
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-semibold text-ink">
-              {t('location.title')}
-            </h2>
-            <p className="mt-3 text-ink-soft leading-relaxed">
-              {t('location.body')}
-            </p>
-            <p className="mt-4 text-sm font-medium text-ink">{site.address}</p>
+        <div className="mb-10 max-w-2xl">
+          <p className="text-sm font-semibold uppercase tracking-wider text-aegean-600">
+            {t('location.eyebrow')}
+          </p>
+          <h2 className="mt-2 font-display text-3xl font-semibold text-ink">
+            {t('location.title')}
+          </h2>
+          <p className="mt-3 text-ink-soft leading-relaxed">
+            {t('location.body')}
+          </p>
+          <p className="mt-3 text-sm font-medium text-ink">{site.address}</p>
+          <a
+            href="#map"
+            className="mt-3 inline-flex text-sm font-semibold text-aegean-700 hover:text-aegean-800"
+          >
+            {t('location.mapLink')}
+          </a>
+        </div>
 
-            <ul className="mt-8 space-y-3">
-              {apartment.nearby.map((place) => (
-                <li
-                  key={place.key}
-                  className="flex items-center justify-between rounded-2xl bg-sand-50 px-4 py-3 ring-1 ring-sand-200"
-                >
-                  <span className="flex items-center gap-2.5 text-ink">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-aegean-100 text-aegean-700">
-                      <svg
-                        className="h-4 w-4"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                        strokeWidth={1.5}
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
-                        />
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"
-                        />
-                      </svg>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {apartment.surroundings.map((group) => (
+            <div
+              key={group.key}
+              className="rounded-2xl bg-sand-50 p-5 ring-1 ring-sand-200"
+            >
+              <h3 className="font-display text-base font-semibold text-aegean-800">
+                {group.title}
+              </h3>
+              <ul className="mt-4 space-y-2.5">
+                {group.items.map((place) => (
+                  <li
+                    key={place.key}
+                    className="flex items-start justify-between gap-3 text-sm"
+                  >
+                    <span className="text-ink-soft">{place.name}</span>
+                    <span className="flex-shrink-0 font-semibold text-aegean-700">
+                      {place.distance}
                     </span>
-                    {place.name}
-                  </span>
-                  <span className="text-sm font-semibold text-aegean-700">
-                    {place.distance}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
 
-          <div className="overflow-hidden rounded-3xl shadow-lg ring-1 ring-sand-200 aspect-[4/3] lg:aspect-auto lg:min-h-[420px]">
-            <iframe
-              title={t('location.mapTitle')}
-              src={mapSrc}
-              className="h-full w-full min-h-[320px] border-0"
-              loading="lazy"
-            />
-          </div>
+        <p className="mt-4 text-xs text-ink-muted">{t('location.disclaimer')}</p>
+
+        <div
+          id="map"
+          className="mt-10 overflow-hidden rounded-3xl shadow-lg ring-1 ring-sand-200 aspect-[16/9] lg:aspect-[21/9]"
+        >
+          <iframe
+            title={t('location.mapTitle')}
+            src={mapSrc}
+            className="h-full w-full min-h-[280px] border-0"
+            loading="lazy"
+          />
         </div>
       </div>
     </section>
