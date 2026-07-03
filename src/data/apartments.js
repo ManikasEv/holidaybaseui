@@ -7,7 +7,7 @@
 export const site = {
   name: 'Holiday Base',
   /** Live site origin — update when you deploy (no trailing slash). */
-  siteUrl: 'https://holidaybasechania.com',
+  siteUrl: 'https://holidaybase-chania.com',
   address: 'ΠΕΟ Κισσάμου Χανίων 32, 731 00 Stalos, Greece',
   rating: 10,
   reviewCount: 2,

@@ -11,7 +11,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 const publicDir = join(__dirname, '..', 'public')
 
 /** Keep in sync with src/data/apartments.js → site.siteUrl */
-const SITE_URL = (process.env.VITE_SITE_URL || 'https://holidaybasechania.com').replace(
+const SITE_URL = (process.env.VITE_SITE_URL || 'https://holidaybase-chania.com').replace(
   /\/$/,
   '',
 )

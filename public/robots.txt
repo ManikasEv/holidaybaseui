@@ -6,4 +6,4 @@ Allow: /
 Allow: /og-image.jpg
 Allow: /images/
 
-Sitemap: https://holidaybasechania.com/sitemap.xml
+Sitemap: https://holidaybase-chania.com/sitemap.xml
