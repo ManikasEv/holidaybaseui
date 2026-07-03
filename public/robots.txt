@@ -1,0 +1,9 @@
+# Holiday Base — Stalos - Chania - Crete - Greece
+User-agent: *
+Allow: /
+
+# Social / search thumbnail
+Allow: /og-image.jpg
+Allow: /images/
+
+Sitemap: https://holidaybasechania.com/sitemap.xml
