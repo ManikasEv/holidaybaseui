@@ -35,16 +35,6 @@ export function useApartmentContent(id) {
     highlights: copy.highlights,
     amenityCategories,
     surroundings,
-    policies: base.policyTimes
-      ? {
-          checkIn: base.policyTimes.checkIn,
-          checkOut: t('policies.until', { time: base.policyTimes.checkOut }),
-          pets: t('policies.petsValue'),
-          parties: t('policies.partiesValue'),
-          minAge: t('policies.minAgeValue'),
-          languages: t('policies.languagesValue'),
-        }
-      : null,
   }
 }
 

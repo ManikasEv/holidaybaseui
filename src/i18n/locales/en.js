@@ -208,17 +208,55 @@ export default {
   policies: {
     eyebrow: 'House rules',
     title: 'Good to know',
-    checkIn: 'Check-in',
-    checkOut: 'Check-out',
-    pets: 'Pets',
-    parties: 'Parties',
-    age: 'Age',
-    languages: 'Languages',
-    until: 'Until {time}',
-    petsValue: 'Pets are not allowed',
-    partiesValue: 'No hen, stag or similar parties',
-    minAgeValue: 'Minimum check-in age: 18',
+    intro:
+      'Holiday Base takes special requests — add them in the next step when booking!',
     languagesValue: 'Greek, English',
+    items: [
+      {
+        label: 'Check-in',
+        value:
+          'From 16:00\nYou\'ll need to let the property know in advance what time you\'ll arrive.',
+      },
+      {
+        label: 'Check-out',
+        value: 'Until 11:00',
+      },
+      {
+        label: 'Cancellation / prepayment',
+        value:
+          'Cancellation and prepayment policies vary according to accommodation type. Please check what conditions may apply to each option when making your selection.',
+      },
+      {
+        label: 'Damage policy',
+        value:
+          'If you cause damage to the property during your stay, you could be asked to pay up to €300 after check-out, according to this property\'s Damage Policy.',
+      },
+      {
+        label: 'Children',
+        value:
+          'Children of any age are welcome.\n\nTo see correct prices and occupancy information, please add the number of children in your group and their ages when booking.',
+      },
+      {
+        label: 'Cots & extra beds',
+        value: 'Cots and extra beds are not available at this property.',
+      },
+      {
+        label: 'Age restriction',
+        value: 'There is no age requirement for check-in.',
+      },
+      {
+        label: 'Smoking',
+        value: 'Smoking is not allowed.',
+      },
+      {
+        label: 'Parties',
+        value: 'Parties/events are not allowed.',
+      },
+      {
+        label: 'Pets',
+        value: 'Pets are not allowed.',
+      },
+    ],
   },
   footer: {
     blurb:

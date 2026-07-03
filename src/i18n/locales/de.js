@@ -208,17 +208,55 @@ export default {
   policies: {
     eyebrow: 'Hausregeln',
     title: 'Gut zu wissen',
-    checkIn: 'Check-in',
-    checkOut: 'Check-out',
-    pets: 'Haustiere',
-    parties: 'Partys',
-    age: 'Alter',
-    languages: 'Sprachen',
-    until: 'Bis {time}',
-    petsValue: 'Haustiere nicht erlaubt',
-    partiesValue: 'Keine Junggesellenfeiern o. Ä.',
-    minAgeValue: 'Mindestalter Check-in: 18',
+    intro:
+      'Holiday Base nimmt Sonderwünsche entgegen — fügen Sie diese im nächsten Schritt bei der Buchung hinzu!',
     languagesValue: 'Griechisch, Englisch',
+    items: [
+      {
+        label: 'Check-in',
+        value:
+          'Ab 16:00\nBitte teilen Sie der Unterkunft im Voraus Ihre Ankunftszeit mit.',
+      },
+      {
+        label: 'Check-out',
+        value: 'Bis 11:00',
+      },
+      {
+        label: 'Stornierung / Vorauszahlung',
+        value:
+          'Stornierungs- und Vorauszahlungsbedingungen variieren je nach Unterkunftstyp. Bitte prüfen Sie die Bedingungen bei Ihrer Auswahl.',
+      },
+      {
+        label: 'Schadensrichtlinie',
+        value:
+          'Bei Schäden an der Unterkunft während Ihres Aufenthalts können Sie nach dem Check-out bis zu €300 zahlen müssen, gemäß der Schadensrichtlinie.',
+      },
+      {
+        label: 'Kinder',
+        value:
+          'Kinder jeden Alters sind willkommen.\n\nFür korrekte Preise und Belegung geben Sie bitte Anzahl und Alter der Kinder bei der Buchung an.',
+      },
+      {
+        label: 'Babybetten & Zustellbetten',
+        value: 'Babybetten und Zustellbetten sind in dieser Unterkunft nicht verfügbar.',
+      },
+      {
+        label: 'Altersbeschränkung',
+        value: 'Es gibt keine Altersanforderung für den Check-in.',
+      },
+      {
+        label: 'Rauchen',
+        value: 'Rauchen ist nicht gestattet.',
+      },
+      {
+        label: 'Partys',
+        value: 'Partys/Veranstaltungen sind nicht gestattet.',
+      },
+      {
+        label: 'Haustiere',
+        value: 'Haustiere sind nicht gestattet.',
+      },
+    ],
   },
   footer: {
     blurb:

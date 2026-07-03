@@ -208,17 +208,55 @@ export default {
   policies: {
     eyebrow: 'Regole della casa',
     title: 'Buono a sapersi',
-    checkIn: 'Check-in',
-    checkOut: 'Check-out',
-    pets: 'Animali',
-    parties: 'Feste',
-    age: 'Età',
-    languages: 'Lingue',
-    until: 'Fino alle {time}',
-    petsValue: 'Animali non ammessi',
-    partiesValue: 'Niente addii al celibato o feste simili',
-    minAgeValue: 'Età minima check-in: 18',
+    intro:
+      'Holiday Base accetta richieste speciali — aggiungile nel passaggio successivo durante la prenotazione!',
     languagesValue: 'Greco, inglese',
+    items: [
+      {
+        label: 'Check-in',
+        value:
+          'Dalle 16:00\nDovrai comunicare in anticipo alla struttura l’orario di arrivo.',
+      },
+      {
+        label: 'Check-out',
+        value: 'Entro le 11:00',
+      },
+      {
+        label: 'Cancellazione / prepagamento',
+        value:
+          'Le politiche di cancellazione e prepagamento variano in base al tipo di alloggio. Controlla le condizioni applicabili al momento della selezione.',
+      },
+      {
+        label: 'Politica danni',
+        value:
+          'Se causi danni alla struttura durante il soggiorno, potrebbe esserti richiesto di pagare fino a €300 dopo il check-out, secondo la Politica Danni.',
+      },
+      {
+        label: 'Bambini',
+        value:
+          'I bambini di qualsiasi età sono i benvenuti.\n\nPer prezzi e occupazione corretti, indica il numero di bambini e le loro età in fase di prenotazione.',
+      },
+      {
+        label: 'Culle e letti extra',
+        value: 'Culle e letti extra non sono disponibili in questa struttura.',
+      },
+      {
+        label: 'Limite di età',
+        value: 'Non c’è un requisito di età per il check-in.',
+      },
+      {
+        label: 'Fumo',
+        value: 'Non è consentito fumare.',
+      },
+      {
+        label: 'Feste',
+        value: 'Feste/eventi non sono consentiti.',
+      },
+      {
+        label: 'Animali',
+        value: 'Gli animali non sono ammessi.',
+      },
+    ],
   },
   footer: {
     blurb:

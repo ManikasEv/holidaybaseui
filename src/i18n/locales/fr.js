@@ -208,17 +208,55 @@ export default {
   policies: {
     eyebrow: 'Règles de la maison',
     title: 'Bon à savoir',
-    checkIn: 'Arrivée',
-    checkOut: 'Départ',
-    pets: 'Animaux',
-    parties: 'Fêtes',
-    age: 'Âge',
-    languages: 'Langues',
-    until: 'Jusqu’à {time}',
-    petsValue: 'Animaux non admis',
-    partiesValue: 'Pas d’enterrements de vie de célibataire',
-    minAgeValue: 'Âge minimum à l’arrivée : 18 ans',
+    intro:
+      'Holiday Base accepte les demandes spéciales — ajoutez-les à l’étape suivante lors de la réservation !',
     languagesValue: 'Grec, anglais',
+    items: [
+      {
+        label: 'Arrivée',
+        value:
+          'À partir de 16:00\nVous devrez indiquer à l’avance l’heure d’arrivée à l’établissement.',
+      },
+      {
+        label: 'Départ',
+        value: 'Jusqu’à 11:00',
+      },
+      {
+        label: 'Annulation / prépaiement',
+        value:
+          'Les conditions d’annulation et de prépaiement varient selon le type d’hébergement. Vérifiez les conditions applicables lors de votre sélection.',
+      },
+      {
+        label: 'Politique de dommages',
+        value:
+          'En cas de dommages pendant votre séjour, un montant allant jusqu’à 300 € pourra vous être demandé après le départ, selon la politique de dommages.',
+      },
+      {
+        label: 'Enfants',
+        value:
+          'Les enfants de tout âge sont les bienvenus.\n\nPour des prix et une occupation corrects, indiquez le nombre d’enfants et leur âge lors de la réservation.',
+      },
+      {
+        label: 'Lits bébé & lits d’appoint',
+        value: 'Les lits bébé et lits d’appoint ne sont pas disponibles.',
+      },
+      {
+        label: 'Restriction d’âge',
+        value: 'Il n’y a pas d’âge minimum pour l’arrivée.',
+      },
+      {
+        label: 'Tabac',
+        value: 'Il est interdit de fumer.',
+      },
+      {
+        label: 'Fêtes',
+        value: 'Les fêtes/événements ne sont pas autorisés.',
+      },
+      {
+        label: 'Animaux',
+        value: 'Les animaux ne sont pas admis.',
+      },
+    ],
   },
   footer: {
     blurb:
