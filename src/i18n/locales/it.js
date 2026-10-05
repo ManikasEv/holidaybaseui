@@ -1,11 +1,11 @@
 export default {
   meta: {
     title:
-      'Holiday Base | Affitto appartamento fronte mare a Stalos - La Canea - Creta - Grecia',
+      'Holiday Base | Appartamento a 20 m dalla spiaggia a Stalos - La Canea - Creta',
     description:
-      'Affitta un moderno appartamento al piano terra fronte mare a Stalos - La Canea - Creta - Grecia. Holiday Base è a 20 m dalla spiaggia — 70 m², 2 camere, fino a 6 ospiti.',
+      'Prenota un appartamento per famiglie a 20 metri dalla spiaggia di Stalos, La Canea, Creta. Parcheggio gratuito, Wi-Fi veloce, self check-in e ristoranti vicini. 2 camere, fino a 6 ospiti.',
     keywords:
-      'affitto appartamento La Canea, affitto appartamento Chania, affitto appartamento Creta, appartamento fronte mare Stalos - La Canea, Holiday Base Stalos - Chania',
+      'appartamento 20 metri dalla spiaggia La Canea, appartamento famiglia Stalos, self check-in Creta, parcheggio gratuito affitto Chania, affitto fronte mare Stalos La Canea Creta, Holiday Base Stalos',
   },
   nav: {
     apartments: 'Appartamenti',
@@ -17,9 +17,17 @@ export default {
   },
   hero: {
     badge: 'Fronte mare · Stalos - La Canea - Creta',
-    titleBefore: 'Svegliati sull’Egeo a',
+    titleBefore: 'La tua vacanza al mare inizia a',
     subtitle:
-      'Moderno appartamento al piano terra a soli 20 m dalla spiaggia sabbiosa di Kato Stalos. Ideale per coppie, famiglie e gruppi fino a 6 persone.',
+      'Due minuti fino alla sabbia, caffè in terrazza e sere che sanno di Creta. Holiday Base è il posto semplice e soleggiato dove le famiglie tornano — la spiaggia alla porta, La Canea a un breve tragitto.',
+    benefits: [
+      '20 m dalla spiaggia',
+      'Parcheggio gratuito',
+      'Wi-Fi veloce',
+      'Self check-in',
+      'Perfetto per famiglie',
+      'Ristoranti e negozi vicini',
+    ],
     chooseApartment: 'Scegli il tuo appartamento',
     viewPhotos: 'Vedi le foto',
     ratingLabel: 'Eccezionale',
@@ -68,6 +76,18 @@ export default {
     hostTitle: 'Il tuo host',
     hostScore: 'Punteggio host',
     hostLanguages: 'Lingue parlate',
+    areaEyebrow: 'Intorno a te',
+    areaTitle: 'Stalos alla porta, La Canea quando vuoi',
+    areaBody:
+      'Esci e la giornata si scrive da sola. La spiaggia di Stalos è a 20 metri — ombrelloni, acqua calda e quel tramonto cretese che arriva tardi. Taverne, caffè e piccoli negozi sono a due passi, quindi la cena non è mai un progetto.\n\nQuando ti viene voglia di città, la Città Vecchia di La Canea è a circa 20 minuti in auto o in bus: il porto veneziano, la fortezza Firkas, il mercato e i vicoli. Platanias, Agia Marina e le spiagge dell’ovest sono ancora più vicine. Nuoto al mattino, passeggiata in città vecchia nel pomeriggio, e di nuovo in terrazza prima che se ne vada la luce.',
+    activities: [
+      'Nuoto alla spiaggia di Stalos',
+      'Tramonto in terrazza',
+      'Cena in una taverna vicina',
+      'Città Vecchia di La Canea',
+      'Platanias e Agia Marina',
+      'Giornate in famiglia al mare',
+    ],
   },
   amenities: {
     eyebrow: 'Cosa include',
@@ -283,14 +303,14 @@ export default {
       badge: 'Disponibile ora',
       distanceToBeach: '20 m dalla spiaggia di Stalos',
       description:
-        'Holiday Base è un moderno appartamento al piano terra a soli 20 metri dalla spiaggia sabbiosa di Kato Stalos. Su 70 m² offre 2 camere da letto, 1 bagno privato, un soggiorno luminoso, una cucina completamente attrezzata, una terrazza spaziosa e un’area esterna privata. Ideale per coppie, famiglie o gruppi fino a 6 ospiti.\n\nLa posizione è tranquilla e pratica, con facile accesso a Platanias, la Città Vecchia di La Canea e le spiagge della Creta occidentale. Gli ospiti ricevono istruzioni chiare per il check-in e utili informazioni locali.\n\nIl nostro obiettivo è un soggiorno confortevole, ben organizzato e piacevole, con consigli locali e assistenza pratica quando serve.',
+        'Immagina: ti svegli, apri la porta e il mare è già lì. Holiday Base è a 20 metri dalla spiaggia sabbiosa di Kato Stalos — abbastanza vicino per un bagno prima del caffè, abbastanza tranquillo per un pomeriggio lento in terrazza.\n\nDentro, 70 m² luminosi e senza fretta: due camere, un bagno privato, un soggiorno per un film dopo il tramonto e una cucina pronta per colazioni lunghe. Fuori, la terrazza è dove succede davvero la vacanza — tavola apparecchiata, brezza e nessun posto in cui devi correre.\n\nPensato per famiglie e amici (fino a 6), con parcheggio gratuito, Wi-Fi veloce e self check-in. Dimitris è qui con consigli locali quando li vuoi.',
       highlights: [
-        '20 m dalla spiaggia sabbiosa di Kato Stalos',
-        'Appartamento al piano terra di 70 m²',
-        '2 camere · 1 bagno privato',
-        'Terrazza spaziosa e area esterna privata',
-        'Cucina completamente attrezzata',
-        'Fino a 6 ospiti',
+        'Bagno al mattino, a 20 m dalla porta',
+        'Colazioni e tramonti in terrazza',
+        'Self check-in — arrivi con i tuoi tempi',
+        'Parcheggio gratuito e Wi-Fi veloce',
+        'Spazio per tutta la famiglia, fino a 6',
+        'Taverne e negozi a pochi passi',
       ],
     },
     'holidaybase-2': {

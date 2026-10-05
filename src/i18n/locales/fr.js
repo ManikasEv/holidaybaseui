@@ -1,11 +1,11 @@
 export default {
   meta: {
     title:
-      'Holiday Base | Location d’appartement en bord de mer à Stalos - La Canée - Crète - Grèce',
+      'Holiday Base | Appartement à 20 m de la plage à Stalos - La Canée - Crète',
     description:
-      'Louez un appartement moderne de plain-pied en bord de mer à Stalos - La Canée - Crète - Grèce. Holiday Base est à 20 m de la plage — 70 m², 2 chambres, jusqu’à 6 voyageurs.',
+      'Réservez un appartement familial à 20 mètres de la plage de Stalos, La Canée, Crète. Parking gratuit, Wi-Fi rapide, self check-in et restaurants à proximité. 2 chambres, jusqu’à 6 voyageurs.',
     keywords:
-      'location appartement La Canée, location appartement Chania, location appartement Crète, appartement bord de mer Stalos - La Canée, Holiday Base Stalos - Chania',
+      'appartement 20 mètres plage La Canée, appartement familial Stalos, self check-in Crète, parking gratuit location Chania, location bord de mer Stalos La Canée Crète, Holiday Base Stalos',
   },
   nav: {
     apartments: 'Appartements',
@@ -17,9 +17,17 @@ export default {
   },
   hero: {
     badge: 'Bord de mer · Stalos - La Canée - Crète',
-    titleBefore: 'Réveillez-vous face à l’Égée à',
+    titleBefore: 'Vos vacances à la mer commencent à',
     subtitle:
-      'Appartement moderne de plain-pied à seulement 20 m de la plage de sable de Kato Stalos. Idéal pour couples, familles et groupes jusqu’à 6 personnes.',
+      'Deux minutes jusqu’au sable, un café sur la terrasse et des soirées qui ont le goût de la Crète. Holiday Base est l’adresse simple et ensoleillée où les familles reviennent — la plage à la porte, La Canée à une courte route.',
+    benefits: [
+      '20 m de la plage',
+      'Parking gratuit',
+      'Wi-Fi rapide',
+      'Self check-in',
+      'Idéal pour les familles',
+      'Restaurants & boutiques à proximité',
+    ],
     chooseApartment: 'Choisir votre appartement',
     viewPhotos: 'Voir les photos',
     ratingLabel: 'Exceptionnel',
@@ -68,6 +76,18 @@ export default {
     hostTitle: 'Votre hôte',
     hostScore: 'Note de l’hôte',
     hostLanguages: 'Langues parlées',
+    areaEyebrow: 'Autour de vous',
+    areaTitle: 'Stalos à votre porte, La Canée quand vous voulez',
+    areaBody:
+      'Vous sortez et la journée s’écrit toute seule. La plage de Stalos est à 20 mètres — parasols, eau chaude et ce coucher de soleil crétois qui tarde. Tavernes, cafés et petites boutiques sont à quelques pas, le dîner n’est jamais un projet.\n\nQuand l’envie de ville arrive, la vieille ville de La Canée est à environ 20 minutes en voiture ou en bus : le port vénitien, la forteresse Firkas, le marché et les ruelles. Platanias, Agia Marina et les plages de l’ouest sont encore plus proches. Nager le matin, flâner dans la vieille ville l’après-midi, et revenir sur la terrasse avant que la lumière parte.',
+    activities: [
+      'Bain à la plage de Stalos',
+      'Coucher de soleil sur la terrasse',
+      'Dîner dans une taverne',
+      'Vieille ville de La Canée',
+      'Platanias & Agia Marina',
+      'Journées en famille au bord de la mer',
+    ],
   },
   amenities: {
     eyebrow: 'Inclus',
@@ -283,14 +303,14 @@ export default {
       badge: 'Disponible',
       distanceToBeach: '20 m de la plage de Stalos',
       description:
-        'Holiday Base est un appartement moderne de plain-pied à seulement 20 mètres de la plage de sable de Kato Stalos. Sur 70 m², il propose 2 chambres, 1 salle de bain privée, un salon lumineux, une cuisine entièrement équipée, une terrasse spacieuse et un espace extérieur privé. Idéal pour couples, familles ou groupes jusqu’à 6 voyageurs.\n\nL’emplacement est calme et pratique, avec un accès facile à Platanias, la vieille ville de La Canée et les plages de la Crète occidentale. Les voyageurs reçoivent des instructions d’arrivée claires et des informations locales utiles.\n\nNotre objectif est un séjour confortable, bien organisé et agréable, avec des recommandations locales et une aide pratique dès que nécessaire.',
+        'Imaginez : vous vous réveillez, vous ouvrez la porte, et la mer est déjà là. Holiday Base est à 20 mètres de la plage de sable de Kato Stalos — assez près pour une baignade avant le café, assez calme pour un long après-midi sur la terrasse.\n\nÀ l’intérieur, 70 m² lumineux et sans précipitation : deux chambres, une salle de bain privée, un salon pour un film après le coucher du soleil, et une cuisine prête pour de longs petits-déjeuners. Dehors, la terrasse est l’endroit où les vacances se passent vraiment — une table dressée, une brise, et nulle part où il faut se presser.\n\nPensé pour les familles et les amis (jusqu’à 6), avec parking gratuit, Wi-Fi rapide et self check-in. Dimitris est là avec des conseils locaux dès que vous les voulez.',
       highlights: [
-        '20 m de la plage de sable de Kato Stalos',
-        'Appartement de plain-pied de 70 m²',
-        '2 chambres · 1 salle de bain privée',
-        'Terrasse spacieuse & espace extérieur privé',
-        'Cuisine entièrement équipée',
-        'Jusqu’à 6 voyageurs',
+        'Bain du matin, à 20 m de la porte',
+        'Petits-déjeuners et couchers de soleil sur la terrasse',
+        'Self check-in — arrivez à votre rythme',
+        'Parking gratuit et Wi-Fi rapide',
+        'De la place pour toute la famille, jusqu’à 6',
+        'Tavernes et boutiques à quelques pas',
       ],
     },
     'holidaybase-2': {

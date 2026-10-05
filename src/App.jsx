@@ -21,16 +21,25 @@ const galleryModules = import.meta.glob(
   { eager: true, import: 'default' },
 )
 
+/** Emotional shots first: sunset beach, terrace, patio table, bright living room. */
+const FEATURED_ORDER = [8, 13, 3, 22, 15, 1]
+
+function photoNumber(path) {
+  const match = path.match(/hbase(\d+)/i)
+  return match ? Number(match[1]) : 0
+}
+
 function loadGalleryImages() {
-  return Object.entries(galleryModules)
-    .sort(([a], [b]) => {
-      const num = (path) => {
-        const match = path.match(/hbase(\d+)/i)
-        return match ? Number(match[1]) : 0
-      }
-      return num(a) - num(b)
-    })
+  const entries = Object.entries(galleryModules)
+  const byNumber = new Map(entries.map(([path, url]) => [photoNumber(path), url]))
+
+  const featured = FEATURED_ORDER.map((n) => byNumber.get(n)).filter(Boolean)
+  const rest = entries
+    .filter(([path]) => !FEATURED_ORDER.includes(photoNumber(path)))
+    .sort(([a], [b]) => photoNumber(a) - photoNumber(b))
     .map(([, url]) => url)
+
+  return [...featured, ...rest]
 }
 
 export default function App() {
@@ -39,11 +48,21 @@ export default function App() {
   const selected = useApartmentContent(selectedId)
   const isComingSoon = selected.status === 'coming-soon'
 
-  const heroImage = images[1] ?? images[0]
+  const findPhoto = (n) => {
+    const entry = Object.entries(galleryModules).find(
+      ([path]) => photoNumber(path) === n,
+    )
+    return entry?.[1]
+  }
+
+  // Sunset over Stalos Beach — the strongest “holiday” first impression.
+  const heroImage = findPhoto(8) ?? images[0]
+  const patioImage = findPhoto(3) ?? images[0]
+  const exteriorImage = findPhoto(2) ?? images[1] ?? images[0]
 
   const coverImages = {
-    'holidaybase-1': images[0] ?? heroImage,
-    'holidaybase-2': images[1] ?? images[0],
+    'holidaybase-1': patioImage,
+    'holidaybase-2': exteriorImage,
   }
 
   const activeImages = isComingSoon ? [] : images

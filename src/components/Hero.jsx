@@ -35,6 +35,17 @@ export default function Hero({ image }) {
             {t('hero.subtitle')}
           </p>
 
+          <ul className="mt-6 grid max-w-xl grid-cols-2 gap-2 sm:grid-cols-3">
+            {t('hero.benefits').map((item) => (
+              <li
+                key={item}
+                className="rounded-xl bg-white/15 px-3 py-2 text-[13px] font-medium leading-snug text-white ring-1 ring-white/25 backdrop-blur-sm"
+              >
+                {item}
+              </li>
+            ))}
+          </ul>
+
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href="#apartments"

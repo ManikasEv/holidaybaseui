@@ -1,11 +1,11 @@
 export default {
   meta: {
     title:
-      'Holiday Base | Strandnahe Ferienwohnung in Stalos - Chania - Kreta - Griechenland',
+      'Holiday Base | Wohnung 20 m vom Strand in Stalos - Chania - Kreta',
     description:
-      'Mieten Sie eine moderne strandnahe Erdgeschoss-Wohnung in Stalos - Chania - Kreta - Griechenland. Holiday Base liegt 20 m vom Strand entfernt — 70 m², 2 Schlafzimmer, bis 6 Gäste.',
+      'Buchen Sie eine familienfreundliche Wohnung 20 Meter vom Strand von Stalos in Chania, Kreta. Kostenloses Parken, schnelles WLAN, Self-Check-in und Restaurants in der Nähe. 2 Schlafzimmer, bis 6 Gäste.',
     keywords:
-      'Ferienwohnung Chania mieten, Ferienwohnung Kreta mieten, strandnahe Wohnung Stalos - Chania, Ferienapartment Chania - Kreta - Griechenland, Holiday Base Stalos - Chania',
+      'Wohnung 20 Meter vom Strand Chania, Familienwohnung Stalos, Self Check-in Apartment Kreta, kostenloses Parken Ferienwohnung Chania, strandnahe Vermietung Stalos Chania Kreta, Holiday Base Stalos',
   },
   nav: {
     apartments: 'Apartments',
@@ -17,9 +17,17 @@ export default {
   },
   hero: {
     badge: 'Strandlage · Stalos - Chania - Kreta',
-    titleBefore: 'Erwachen am Ägäischen Meer im',
+    titleBefore: 'Ihr Strandurlaub beginnt im',
     subtitle:
-      'Modernes Erdgeschoss-Apartment nur 20 m vom Sandstrand von Kato Stalos. Komfortabel für Paare, Familien und Gruppen bis 6 Personen.',
+      'Zwei Minuten bis zum Sand, Kaffee auf der Terrasse und Abende, die nach Kreta schmecken. Holiday Base ist der unkomplizierte, sonnige Ort, zu dem Familien zurückkehren — Strand vor der Tür, Chania eine kurze Fahrt entfernt.',
+    benefits: [
+      '20 m vom Strand',
+      'Kostenloses Parken',
+      'Schnelles WLAN',
+      'Self-Check-in',
+      'Ideal für Familien',
+      'Restaurants & Läden in der Nähe',
+    ],
     chooseApartment: 'Apartment wählen',
     viewPhotos: 'Fotos ansehen',
     ratingLabel: 'Außergewöhnlich',
@@ -68,6 +76,18 @@ export default {
     hostTitle: 'Ihr Gastgeber',
     hostScore: 'Gastgeber-Bewertung',
     hostLanguages: 'Gesprochene Sprachen',
+    areaEyebrow: 'Rundherum',
+    areaTitle: 'Stalos vor der Tür, Chania wann immer Sie wollen',
+    areaBody:
+      'Sie treten hinaus und der Tag schreibt sich von selbst. Der Strand von Stalos liegt 20 Meter entfernt — Sonnenschirme, warmes Wasser und der späte kretische Sonnenuntergang. Tavernen, Cafés und kleine Läden sind ein kurzer Spaziergang, das Abendessen wird nie zum Projekt.\n\nWenn Sie die Stadt möchten, ist die Altstadt von Chania etwa 20 Minuten mit dem Auto oder Bus entfernt: der venezianische Hafen, die Festung Firkas, der Markt und lange Gassen. Platanias, Agia Marina und die Strände Westkretas liegen noch näher. Morgens schwimmen, nachmittags durch die Altstadt schlendern und vor dem letzten Licht zurück auf der Terrasse sein.',
+    activities: [
+      'Schwimmen am Strand von Stalos',
+      'Sonnenuntergang auf der Terrasse',
+      'Abendessen in der Taverne',
+      'Altstadt von Chania',
+      'Platanias & Agia Marina',
+      'Familientage am Meer',
+    ],
   },
   amenities: {
     eyebrow: 'Inklusive',
@@ -283,14 +303,14 @@ export default {
       badge: 'Jetzt verfügbar',
       distanceToBeach: '20 m vom Strand von Stalos',
       description:
-        'Holiday Base ist ein modernes Erdgeschoss-Apartment nur 20 Meter vom Sandstrand von Kato Stalos. Auf 70 m² finden Sie 2 Schlafzimmer, 1 privates Bad, einen hellen Wohnbereich, eine voll ausgestattete Küche, eine großzügige Terrasse und einen privaten Außenbereich. Ideal für Paare, Familien oder Gruppen bis 6 Gäste.\n\nDie Lage ist ruhig und praktisch, mit einfachem Zugang zu Platanias, der Altstadt von Chania und den Stränden Westkretas. Gäste erhalten klare Check-in-Anweisungen und nützliche lokale Informationen.\n\nUnser Ziel ist ein komfortabler, gut organisierter und angenehmer Aufenthalt — mit lokalen Tipps und praktischer Hilfe, wann immer nötig.',
+        'Stellen Sie sich vor: Sie wachen auf, schieben die Tür auf, und das Meer ist schon da. Holiday Base liegt 20 Meter vom Sandstrand von Kato Stalos — nah genug für ein Morgenbad vor dem Kaffee und ruhig genug für einen langen Nachmittag auf der Terrasse.\n\nDrinnen fühlen sich 70 m² hell und unaufgeregt an: zwei Schlafzimmer, ein privates Bad, ein Wohnzimmer für Filme nach Sonnenuntergang und eine Küche für lange Frühstücke. Draußen passiert der Urlaub wirklich — ein gedeckter Tisch, eine Brise und nichts, wofür Sie sich beeilen müssen.\n\nGemacht für Familien und Freunde (bis 6), mit kostenlosem Parken, schnellem WLAN und Self-Check-in. Dimitris ist mit lokalen Tipps da, wann immer Sie sie wollen.',
       highlights: [
-        '20 m vom Sandstrand von Kato Stalos',
-        '70 m² Erdgeschoss-Apartment',
-        '2 Schlafzimmer · 1 privates Bad',
-        'Großzügige Terrasse & privater Außenbereich',
-        'Voll ausgestattete Küche',
-        'Bis zu 6 Gäste',
+        'Morgenschwimmen, 20 m von der Tür',
+        'Frühstück und Sonnenuntergang auf der Terrasse',
+        'Self-Check-in — ankommen, wann Sie wollen',
+        'Kostenloses Parken und schnelles WLAN',
+        'Platz für die ganze Familie, bis 6',
+        'Tavernen und Läden nur einen kurzen Weg entfernt',
       ],
     },
     'holidaybase-2': {

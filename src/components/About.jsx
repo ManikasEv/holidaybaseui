@@ -95,6 +95,34 @@ export default function About({ apartment }) {
               </ul>
             )}
 
+            {!comingSoon && (
+              <div className="mt-10">
+                <p className="text-sm font-semibold uppercase tracking-wider text-aegean-600">
+                  {t('about.areaEyebrow')}
+                </p>
+                <h3 className="mt-2 font-display text-2xl font-semibold text-ink">
+                  {t('about.areaTitle')}
+                </h3>
+                <div className="mt-4 space-y-4 text-[17px] leading-relaxed text-ink-soft">
+                  {t('about.areaBody')
+                    .split('\n\n')
+                    .map((p) => (
+                      <p key={p.slice(0, 32)}>{p}</p>
+                    ))}
+                </div>
+                <ul className="mt-5 flex flex-wrap gap-2">
+                  {t('about.activities').map((item) => (
+                    <li
+                      key={item}
+                      className="rounded-full bg-aegean-50 px-3 py-1.5 text-sm font-medium text-aegean-800"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             {!comingSoon && site.host && (
               <div className="mt-8 flex items-center gap-4 rounded-2xl bg-sand-50 p-4 ring-1 ring-sand-200">
                 <span className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full bg-aegean-600 font-display text-xl font-semibold text-white">
